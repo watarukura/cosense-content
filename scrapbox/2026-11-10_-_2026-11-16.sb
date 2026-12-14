@@ -1,0 +1,55 @@
+2026-11-10 - 2026-11-16
+読んだ記事
+ [AWSを利用する上で知っておきたい名前解決の話 2026 by nagisa_53 - Speaker Deck https://speakerdeck.com/nagisa53/aws-o-riyou-suru-ue-de-shi-te-okitai-namae-kaiketsu-no-hanashi-2026]
+ 	まだあんまり理解できてないんだよな
+ 	特にプライベートDNS
+ [ドコモオンラインショップとMy docomoへの不正アクセスについてまとめてみた - piyolog https://piyolog.hatenadiary.jp/entry/2026/11/09/090504]
+ 	ドコモに関してはさもありなんという感じだ
+ [AIと始める監視基盤なしの セキュリティ監視 / secmon-without-a-siem by Masayoshi Mizutani - Speaker Deck https://speakerdeck.com/mizutani/ai-to-hajimeru-kanshi-kiban-nashi-no-sekyuriti-kanshi-2]
+ 	改めて、セキュリティ監視ってものを考えないとなぁ...
+ 	WAFは必須で、WAFで止められるものは十分にたくさんあるけど全部ではないし
+ [AWS Emulator and the engineer's job when agents write the code | All Things Distributed https://www.allthingsdistributed.com/2026/11/aws-emulator-and-the-engineers-job-when-agents-write-the-code.html]
+ 	AWS Emulator、ちょっといじりたいのよね
+ 	[aws-emulatorにTerraformでリソースを作成できるか試してみる | フューチャー技術ブログ https://future-architect.github.io/articles/20261113a/]
+ 		terraformでいじってる人がいる
+ [Notion AIのチャット記録が委託先から流出した可能性についてまとめてみた - piyolog https://piyolog.hatenadiary.jp/entry/2026/11/11/125745]
+ 	Notion、好きで使ってる人もいっぱいいるからまぁ被害範囲は広そうよね
+ [【茨城・つくば】HYROX全8種目をトレーニングできる屋外型ジム「THE EIGHT GYM つくば」が誕生！オープンに伴いクラウドファンディングを実施 | リトルリンク株式会社のプレスリリース https://prtimes.jp/main/html/rd/p/000000014.000161875.html]
+ 	HYROX、ちょっと興味がある
+ [/keroxp/そのヤバいDockerイメージをいつまで使うのか]
+ 	Rust / Go / Python / Node.jsなら間違いなくDistrolessを使えばいい
+ 	PHPはなぁ...
+ 	https://github.com/loilo-inc/bistro 使ってみるか？
+ [エヌビディア揺るがす中国スパイ疑惑、渦中の女性について分かっていること - CNN.co.jp https://www.cnn.co.jp/world/35254684.html]
+ 	革ジャン...
+ 	NVIDIAの先行きが見えなくなったことで、世界的な先行きも不透明に
+ [SlackでMarkdown記法が使えるようになっていた https://zenn.dev/lnest_knowledge/articles/ed5977bd7b6c1f]
+ 	syntax highlightが付くのは嬉しい
+ [人による工数見積もりをやめて、AIに任せることにした - TANP Blog https://www.tanp-blog.com/entry/2026/10/15/110018]
+ 	AIに見積もりさせて、実装してみてフィードバックループを回すことができれば、精度は上がっていきそう？
+ 	AIの出した数字に対してcommitmentできるか、って話はあるけど
+ [ADRをregoでlintする https://zenn.dev/babarot/articles/regomark-adr-checker]
+ 	文章をlintするのはtextlintでやるとして、形式をlintするのにmarkdownlintで足りないのはあるからよさそう
+ [ISUCON2026 で優勝しました（準備編） https://zenn.dev/luvtechno/articles/isucon2026-preparation]
+ 	ハーネス開発の履歴、ちゃんと記録とってあってすごいな...
+ [/shokai/AIを使った自動化とは、判断の完全な言語化である。人間が判断を投げ捨ててAI任せにする事ではない]
+ 	レビュー観点を全て言語化する、とか一気にやるのは無理だけど、徐々に進めることはできるのかもしれない
+ [AWS セキュリティサービスでアクセスキーの漏えいリスクを最小限に抑える実践的な手順 | Amazon Web Services ブログ https://aws.amazon.com/jp/blogs/news/practical-steps-to-minimize-key-exposure-using-aws-security-services/]
+ 	IAMユーザをそもそも使うべきではない、というのはわかっているけど、それでも必要があって作るわけで
+ 		IAMユーザを縛れるポリシーが書けるのはいいな
+
+読んだ本
+ 
+
+書いた
+　
+
+その他
+　
+
+XPosts
+
+
+#週報
+<[2026-11-03 - 2026-11-09]
+[2026-11-17 - 2026-11-23]>
