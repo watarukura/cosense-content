@@ -1,0 +1,70 @@
+2026-12-22 - 2026-12-28
+読んだ記事
+ [成人向けヒット作の開発者が語る“デバンキング問題”の実態。Steamの売上は銀行が返金、でも税金は発生―IGDA日本が12月31日まで事例を募集中 | Game*Spark - 国内・海外ゲーム情報サイト https://www.gamespark.jp/article/2026/12/24/176498.html]
+ [ゲームの売上金が受け取れない「デバンキング問題」。実態調査を行うIGDA日本はどのような情報を求めているのか，佐藤 翔氏に聞いた  https://www.4gamer.net/games/999/G999905/20261222029/]
+ 	デバンキング問題、引き続きウォッチ
+ [手作り感満載の「除草ロボ」に、なぜ熱視線？　きっかけは田んぼのストレス　発案者に聞いた苦悩の道のり（1/3 ページ） - ITmedia NEWS https://www.itmedia.co.jp/news/article/2612/24/2000004337/]
+ 	鉄腕DASHでみたやつだ
+ [日々の覚書: max_connectionsでリソースを制御しようとすることの限界 https://yoku0825.blogspot.com/2026/12/maxconnections.html?m=1]
+ 	max_connectionsで制限が必要なのはWordPressでMySQLサーバ腹持ちの場合くらい、という話
+ [本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？ https://zenn.dev/yumemi_inc/articles/do-you-really-need-dpop]
+ 	BFF、最初は何のためにあるのかわからなかったんだけど、セキュリティ境界と考えると役割を理解しやすいんだよな
+ 	APIサーバを露出させるの怖いからなぁ
+ [Windowsの不要機能を一括除去する「WinScript」v3.0.0が公開、AI機能の削除を強化 - 窓の杜 https://forest.watch.impress.co.jp/docs/news/2166414.html]
+ 	お、令和版窓の手か？
+ [旧iOSで「三井住友銀行アプリ」利用者が被害にあった不正送金についてまとめてみた - piyolog https://piyolog.hatenadiary.jp/entry/2026/12/21/160920]
+ 	どうやらSMBCのアプリ自体の問題じゃなくて古いiOSを侵害するマルウェアがあるらしいなぁ...
+ 	[iPhoneを狙う攻撃ツール「Coruna」「DarkSword」についてまとめてみた - piyolog https://piyolog.hatenadiary.jp/entry/2026/12/22/182340]
+ [全社セキュリティ組織の設計と配置について - ANDPAD Tech Blog https://tech.andpad.co.jp/entry/2026/12/17/100000]
+ 	PSIRT，初耳
+ [ログインにはMFAをかけるのに、SaaSのAPIキーは単体で叩けていいのかという話｜Tatsuya Nakano / howdy39 https://note.com/howdy39/n/n03edc0e3f608]
+ 	OIDCとかWorkload Identity Federationとか、むずい
+ 	APIキー +αで他要素認証する、っていう考え方かな
+ 		IP制限とか
+ 		特定repoのGitHub Actionsからのアクセスに制限、とか
+ [AWS環境におけるARTEX AIエージェントの活動を検知し、防御する方法 | AWSセキュリティブログ https://aws.amazon.com/jp/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/]
+ 	[VPCとサブネットへのパブリックアクセスをブロックする - Amazon Virtual Private Cloud https://docs.aws.amazon.com/vpc/latest/userguide/security-vpc-bpa.html]
+ 		VPC Block Public Access、開発環境系には設定した方が良さそうだなぁ
+ 		AWS WAFの設定ミスったときとかに困るし
+ [1.PostgreSQLでデータレイク！？2026年現在の状況を確認する https://zenn.dev/nttdata_tech/articles/pg-lake-series-01-htap-ltap]
+ 	PostgreSQL、いいなー(MySQLの民)
+ [治安極悪の麻雀ゲーム『深夜雀荘』開発者に聞く、雀荘文化へのこだわり　卓は叩くし牌は投げるけど麻雀はガチ - KAI-YOU     https://kai-you.net/article/97486]
+ 	治安...
+ 	おもしろそうではある
+ [プリキュアつながるぱずるんという過酷な荒野に挑む戦士たちへ｜人のプーさん https://note.com/wineet_the_pooh/n/n5f61b1a2889a]
+ 	全然知らないゲームだったけど、メキシコの荒野なのか
+ [ZOZO開発組織の2026年の振り返りと現状 #開発組織 - Qiita https://qiita.com/sonots/items/74df0913decf87828dce]
+ 	[AI活用の足場をAIでつくる ─AIハーネスで実現する基幹システムのモダナイズ | ZOZO Developers - Speaker Deck https://speakerdeck.com/zozotech/ai-harness-core-system-modernization]
+ 	毎年読んでる気がする
+ 	書き換えに7年掛かるから、という理由でVBSを使い続けるという技術選択をせざるを得なかったが、AIによって2年に短縮できるからやる、となったらしい
+ 		セキュリティは大丈夫なのかそれ...という心配をしてしまうが
+　[耐量子暗号、うちの会社は何をすればいい？ 〜 PQC 移行の期限・手順・費用 - アシアルTechブログ https://blog.asial.co.jp/7249/]
+　	PQC、ゆくゆくはOpenSSLのOpenSSHのバージョンアップになりそうよね
+　[How we closed 3,000 Psalm issues https://psalm.dev/articles/closing-3000-issues]
+　	Psalm、すげぇなー
+　	PHPStan + Larastanばっかで最近使ってないけど...
+　[セカスト通販、クレカ情報5.4万件漏えい　全ケタ＋セキュリティコードも　ログに6カ月間記録「適切でなかった」 - ITmedia NEWS https://www.itmedia.co.jp/news/article/2612/25/2000004406/]
+　	うへぇ
+　	[【ワークライフバランス充実／リモート可】国内外1000店舗以上のセカンドストリートを支えるWebシステム開発エンジニア | 株式会社セカンドリテイリング https://hrmos.co/pages/second-rtl/jobs/00100008]
+　	システム子会社による内製 + 外注、という感じかな
+　
+
+読んだ本
+ 
+
+書いた
+　
+
+その他
+　Enterprise Vibe Codingを超えて
+　	AIエージェントにドキュメントもコードも書かせているリポジトリ、人間が読むようにはできていないので目が滑る
+　	持続性があるとはとても思えない...
+　		複数の人間がそれぞれ自分が書いた部分は理解し、全体を概要的に把握しているリーダーがいて、ようやく運用が回ってきていたのに？
+　	理解する速度が律速する
+
+XPosts
+
+
+#週報
+<[2026-12-15 - 2026-12-21]
+[2026-12-29 - 2027-01-04]>
